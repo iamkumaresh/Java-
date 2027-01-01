@@ -11,7 +11,7 @@ public class AnynomusObj {
         // A obj = new A(); // Normal Object
         // obj.show();
 
-        new A(); // As there are no name of object so, this is known as Anynomus Object.
-        
+        new A().show(); // As there are no name of object so, this is known as Anynomus Object. Cant Use the same object again..
+
     }
 }
